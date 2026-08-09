@@ -5,7 +5,7 @@ set -euo pipefail
 
 PORT="${PORT:-9222}"
 CHROME_EXE="/mnt/c/Program Files/Google/Chrome/Application/chrome.exe"
-PROFILE_DIR='C:\Users\NINGMEI\AppData\Local\Google\Chrome\User Data\DouyinScraping'
+PROFILE_DIR='C:\Users\NINGMEI\AppData\Local\cdp-data'
 
 if curl -sf "http://127.0.0.1:${PORT}/json/version" >/dev/null 2>&1; then
   echo "Chrome 调试端口 ${PORT} 已在监听，无需重复启动。"

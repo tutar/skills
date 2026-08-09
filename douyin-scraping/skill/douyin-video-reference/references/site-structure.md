@@ -36,6 +36,6 @@
 ## 环境：WSL2 + Windows Chrome
 
 - 本机是 WSL2（镜像网络），Windows Chrome 位于 `/mnt/c/Program Files/Google/Chrome/Application/chrome.exe`；
-- 日常 Chrome 常驻时无法再挂调试端口（单实例），因此使用专用 profile（`C:\Users\NINGMEI\AppData\Local\Google\Chrome\User Data\DouyinScraping`）启动；
+- 日常 Chrome 常驻时无法再挂调试端口（单实例），因此使用专用 profile（`C:\Users\NINGMEI\AppData\Local\cdp-data`）启动；
 - 一键启动：`bash scripts/launch-wsl-chrome.sh`（幂等：端口已在监听时直接提示已就绪）；
 - WSL 内 `127.0.0.1:9222` 即 Windows Chrome 的调试端口；`/json/version` 返回的 `webSocketDebuggerUrl` 可直接连接，无需改写 host。
