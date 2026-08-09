@@ -1,7 +1,6 @@
 ---
 name: douyin-video-reference
 description: 抓取指定抖音视频的评论，或按主题返回抖音综合排序靠前的参考视频列表，用于业务视频选题参考。当用户提供抖音视频地址或主题词，并要求获取评论、参考视频或选题效果数据时使用。
-compatibility: Requires Node.js >= 18（脚本经 npx tsx 运行），以及本机（WSL2 下为 Windows 侧）以 --remote-debugging-port=9222 启动并已登录抖音的 Chrome。
 ---
 
 # Douyin Video Reference（抖音视频参考调研）
