@@ -1,0 +1,11 @@
+{
+  "name": "boss-recruiting",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "test": "node --test",
+    "boss": "node skill/boss-recruiting/scripts/boss.mjs"
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "BOSS Recruiting"
+  short_description: "同步并分析 BOSS 联系人、会话、附件与岗位 JD"
+  default_prompt: "Use $boss-recruiting to sync my BOSS data and analyze selected contacts or jobs."

@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {normalizeOnlineResume,validateDownloadedResume} from '../skill/boss-recruiting/scripts/lib/resume.mjs';
+test('resume download validation rejects login error JSON',()=>assert.throws(()=>validateDownloadedResume(Buffer.from('{"code":7,"message":"当前登录状态已失效"}'),'application/json'),/登录状态已失效/));
+test('resume download validation accepts PDF bytes',()=>assert.doesNotThrow(()=>validateDownloadedResume(Buffer.from('%PDF-1.7\nbody'),'application/pdf')));
+test('online resume normalization removes the ephemeral share URL',()=>{const input={name:'test',extendInfo:{shareUrl:'https://example.invalid/token',keep:true}};assert.deepEqual(normalizeOnlineResume(input),{name:'test',extendInfo:{keep:true}});assert.equal(input.extendInfo.shareUrl,'https://example.invalid/token');});
